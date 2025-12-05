@@ -1,0 +1,4 @@
+Instead of CUDA version we can get the Driver Version, with nvidia-smi command.
+Then we need to identify the correct driver that is used in our pc. We need to get the GPU model, OS and driver branch.
+After that we can use the search backend from the https://www.nvidia.com/en-us/drivers/ and get the id of the driver we are looking for.
+Then we get the url of the page of the driver and get the actual latest driver version from that page, compare to our version and return the output.
